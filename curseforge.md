@@ -14,6 +14,6 @@
 - Server side only: players don't need to install anything, and vanilla players can join
 - Only End cities generated after you install it get a ship; cities you already found stay as they are
 - Setting: `shipChance` (100 by default) if you want ships to be common but not guaranteed
-- Fabric, Forge and NeoForge, Minecraft 26.1 to 26.3
+- Minecraft 26.1 to 26.4 on Fabric and NeoForge, and 26.1 to 26.3 on Forge (26.4 follows once Forge supports it)
 - Requires [Mycel](https://www.curseforge.com/minecraft/mc-mods/mycel). Without it the game still starts, and the mod tells players in chat that Mycel is missing
 - In 11 languages: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese and Simplified Chinese
