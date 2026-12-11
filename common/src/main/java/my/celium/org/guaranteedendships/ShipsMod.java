@@ -17,7 +17,7 @@ public final class ShipsMod {
     public static final String ID = "guaranteedendships";
     public static final String NAME = "Guaranteed End Ships";
 
-    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.2.1")
+    public static final ModMetadata META = ModMetadata.builder(ID, NAME, "1.2.2")
             .author("MyCelium")
             .website("https://www.curseforge.com/minecraft/mc-mods/guaranteed-endships")
             .updateUrl("https://wiki.mycelium-gg.org/updates/guaranteedendships.json")
