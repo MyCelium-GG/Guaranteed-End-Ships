@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/header.svg" alt="Guaranteed End Ships" width="100%">
-</p>
+![Guaranteed End Ships](docs/img/page/title.png)
 
 <p align="center">
   <a href="https://www.curseforge.com/minecraft/mc-mods/guaranteed-endships"><img src="https://img.shields.io/curseforge/dt/1802482?style=flat-square&logo=curseforge&logoColor=white&label=downloads&color=F16436" alt="CurseForge downloads"></a>
@@ -13,24 +11,58 @@
   <a href="https://github.com/MyCelium-GG/Guaranteed-End-Ships/blob/main/LICENSE"><img src="https://img.shields.io/github/license/MyCelium-GG/Guaranteed-End-Ships?style=flat-square&color=F2C14E" alt="License"></a>
 </p>
 
-<a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/mycel-required.svg" alt="Mycel is required: this mod needs the Mycel library to run. Install Mycel next to it, for the same Minecraft version and loader. Download it from CurseForge." width="100%"></a>
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/guaranteedendships/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
 
-![About the mod](https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/about-the-mod.svg)
+![An End ship, seen from the side](docs/img/page/ship.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/about.svg" alt="Guaranteed End Ships In vanilla only about one city in five has one, so finding an Elytra can take a long flight from city to city. With this mod, every new End city you find has its ship, its Elytra and its dragon head." width="100%">
+![What it does](docs/img/page/h-what-it-does.png)
 
-![An End ship floating in the End, seen from the side](https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/shots/ship.png)
+You beat the dragon, fly out to find an Elytra, and reach an End city without a ship. Then another one. In vanilla, only about one End city in five has a ship. With this mod, every new End city has one, with its Elytra and its dragon head.
 
-![How it works](https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/how-it-works.svg)
+![How it works](docs/img/page/h-how-it-works.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/how-it-works-box.svg" alt="When an End city is generated without a ship, its layout is rolled again until one has a ship. Every city is still an ordinary vanilla city with vanilla loot, just one of the layouts that comes with a ship. Only End cities generated after you install the mod get a ship. Cities you have already found stay as they are. /locate structure minecraft:end_city finds the nearest city, and with this mod th" width="100%">
+When the game is about to build a city without a ship, the mod lets it try again until the city has one. The result is still a normal Minecraft city with normal loot, so nothing looks out of place.
 
-![Settings](https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/settings.svg)
+This is great for servers, where the first players often take every Elytra nearby.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/settings-table.svg" alt="Settings table: enabled, true, Turns the mod on or off; shipChance, 100, Percent of new End cities that get a ship. 100 means every city" width="100%">
+![Good to know](docs/img/page/h-good-to-know.png)
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/settings-box.svg" alt="Change them with /mycel set guaranteedendships <key> <value>, or in config/guaranteedendships.json." width="100%">
+Only cities that are generated after you install the mod get a ship. Places you have already explored stay as they are.
 
-![Good to know](https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/good-to-know.svg)
+If you don't want a ship every time, lower `shipChance` in the settings. It's 100 percent by default.
 
-<img src="https://raw.githubusercontent.com/MyCelium-GG/Guaranteed-End-Ships/a55994017076/docs/img/banners/good-to-know-box.svg" alt="Server side only. Players don't need to install anything, and vanilla players can join. In singleplayer, install it in your own game. Without Mycel the game still starts: the mod stays off and tells players in chat that Mycel is missing." width="100%">
+![How to install](docs/img/page/h-how-to-install.png)
+
+Put Guaranteed End Ships and Mycel, the small library all our mods use, into your mods folder. On Fabric you also need Fabric API. On a server, only the server needs it, and players can join without any mods. It works in singleplayer too.
+
+- **Minecraft**: 26.1 to 26.4
+- **Loaders**: Fabric, Forge and NeoForge
+- **Java**: 25
+- **Languages**: English, German, Spanish, French, Dutch, Brazilian Portuguese, Russian, Polish, Italian, Japanese, Simplified Chinese
+
+![Settings](docs/img/page/h-settings.png)
+
+The settings are in `config/guaranteedendships.json`. You can also change them in game: from the mod list, on Fabric with Mod Menu, or with `/mycel set guaranteedendships`.
+
+| Key | Default | What it does |
+| --- | --- | --- |
+| `enabled` | `true` | Turns the mod on or off. |
+| `shipChance` | `100` | Percent of new End cities that get a ship, 0 to 100. 100 means every city. |
+
+Every detail is on the wiki.
+
+<p align="center">
+  <a href="https://wiki.mycelium-gg.org/guaranteedendships/"><img src="docs/img/page/b-wiki.png" alt="Wiki" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/mycel"><img src="docs/img/page/b-mycel.png" alt="Get Mycel" height="45"></a>
+</p>
+
+![More from MyCelium](docs/img/page/h-more-from-mycelium.png)
+
+<p align="center">
+  <a href="https://www.curseforge.com/minecraft/mc-mods/essentials-gg"><img src="docs/img/page/b-essentials-gg.png" alt="Essentials GG" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/better-pets"><img src="docs/img/page/b-better-pets.png" alt="Better Pets" height="45"></a>
+  <a href="https://www.curseforge.com/minecraft/mc-mods/instant-xp-pickup"><img src="docs/img/page/b-instantxp.png" alt="InstantXP" height="45"></a>
+</p>
