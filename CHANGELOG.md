@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.2.4] - 2026-12-18
+
+### Changed
+- NeoForge and Forge: also for Minecraft 26.4.1.
+- Requires Mycel 1.9.2 or newer.
+
 ## [1.2.3] - 2026-12-17
 
 ### Changed
